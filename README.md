@@ -127,7 +127,7 @@ src/
 Clone the repository:
 
 ```bash
-git clone https://github.com/sunil-reddy-2003/Amazio-backend.git
+git clone https://github.com/IMMADIMANI/Amazio-backend.git
 cd Amazio-backend
 
 Configure application.properties:
